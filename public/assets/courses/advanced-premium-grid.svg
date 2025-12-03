@@ -1,0 +1,105 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardGradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f3904f"/>
+      <stop offset="100%" stop-color="#3b4371"/>
+    </linearGradient>
+    <linearGradient id="cardGradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#007adf"/>
+      <stop offset="100%" stop-color="#00ecbc"/>
+    </linearGradient>
+    <linearGradient id="cardGradient3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fe8c00"/>
+      <stop offset="100%" stop-color="#f83600"/>
+    </linearGradient>
+    <linearGradient id="cardGradient4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8e2de2"/>
+      <stop offset="100%" stop-color="#4a00e0"/>
+    </linearGradient>
+    <style>
+      .title {
+        font-family: 'Poppins', 'Segoe UI', sans-serif;
+        font-weight: 800;
+        font-size: 32px;
+        fill: #ffffff;
+        text-transform: uppercase;
+      }
+    </style>
+  </defs>
+  <rect width="1200" height="720" fill="#141b2d" rx="40"/>
+  <!-- Grid background -->
+  <g transform="translate(40 40)">
+    <!-- Create 4x4 grid -->
+    <script type="application/ecmascript"><![CDATA[
+      const svgNS = 'http://www.w3.org/2000/svg';
+    ]]></script>
+  </g>
+  <!-- Row 1 -->
+  <rect x="40" y="40" width="270" height="150" rx="20" fill="url(#cardGradient1)" opacity="0.9"/>
+  <text x="60" y="120" class="title">READ</text>
+  <text x="60" y="160" class="title" font-size="28">RECITE FLOW</text>
+
+  <rect x="330" y="40" width="270" height="150" rx="20" fill="url(#cardGradient2)" opacity="0.9"/>
+  <text x="350" y="120" class="title">PREDESTINATION</text>
+
+  <rect x="620" y="40" width="270" height="150" rx="20" fill="url(#cardGradient3)" opacity="0.9"/>
+  <text x="640" y="120" class="title">MONEY</text>
+  <text x="640" y="160" class="title" font-size="28">MATTERS</text>
+
+  <rect x="910" y="40" width="270" height="150" rx="20" fill="url(#cardGradient4)" opacity="0.9"/>
+  <text x="930" y="120" class="title" font-size="26">NEW STORY</text>
+  <text x="930" y="160" class="title" font-size="26">OF ISLAM</text>
+
+  <!-- Row 2 -->
+  <rect x="40" y="210" width="270" height="150" rx="20" fill="url(#cardGradient2)" opacity="0.9"/>
+  <text x="60" y="290" class="title" font-size="26">MUSLIM</text>
+  <text x="60" y="330" class="title" font-size="28">MINORITY</text>
+
+  <rect x="330" y="210" width="270" height="150" rx="20" fill="url(#cardGradient1)" opacity="0.9"/>
+  <text x="350" y="290" class="title" font-size="26">MUSLIM</text>
+  <text x="350" y="330" class="title" font-size="28">ETHICS</text>
+
+  <rect x="620" y="210" width="270" height="150" rx="20" fill="url(#cardGradient3)" opacity="0.9"/>
+  <text x="640" y="290" class="title">MONEY</text>
+  <text x="640" y="330" class="title" font-size="28">MATTERS</text>
+
+  <rect x="910" y="210" width="270" height="150" rx="20" fill="url(#cardGradient2)" opacity="0.9"/>
+  <text x="930" y="290" class="title" font-size="24">MEANING OF</text>
+  <text x="930" y="330" class="title" font-size="32">SALAH</text>
+
+  <!-- Row 3 -->
+  <rect x="40" y="380" width="270" height="150" rx="20" fill="url(#cardGradient4)" opacity="0.9"/>
+  <text x="60" y="460" class="title" font-size="26">LOST IN</text>
+  <text x="60" y="500" class="title" font-size="32">TRANSLATION</text>
+
+  <rect x="330" y="380" width="270" height="150" rx="20" fill="url(#cardGradient3)" opacity="0.9"/>
+  <text x="350" y="460" class="title" font-size="26">FIQH OF</text>
+  <text x="350" y="500" class="title" font-size="32">RAMADAN</text>
+
+  <rect x="620" y="380" width="270" height="150" rx="20" fill="url(#cardGradient1)" opacity="0.9"/>
+  <text x="640" y="460" class="title" font-size="26">FIQH OF</text>
+  <text x="640" y="500" class="title" font-size="28">PURIFICATION</text>
+
+  <rect x="910" y="380" width="270" height="150" rx="20" fill="url(#cardGradient2)" opacity="0.9"/>
+  <text x="930" y="460" class="title" font-size="26">FIQH OF</text>
+  <text x="930" y="500" class="title" font-size="32">PRAYER</text>
+
+  <!-- Row 4 -->
+  <rect x="40" y="550" width="270" height="150" rx="20" fill="url(#cardGradient3)" opacity="0.9"/>
+  <text x="60" y="630" class="title" font-size="24">FIQH OF MARRIAGE</text>
+  <text x="60" y="670" class="title" font-size="24">& DIVORCE</text>
+
+  <rect x="330" y="550" width="270" height="150" rx="20" fill="url(#cardGradient2)" opacity="0.9"/>
+  <text x="350" y="630" class="title" font-size="32">FIQH OF</text>
+  <text x="350" y="670" class="title" font-size="32">FOOD</text>
+
+  <rect x="620" y="550" width="270" height="150" rx="20" fill="url(#cardGradient4)" opacity="0.9"/>
+  <text x="640" y="630" class="title" font-size="26">FIQH OF</text>
+  <text x="640" y="670" class="title" font-size="26">ENTERTAINMENT</text>
+
+  <rect x="910" y="550" width="270" height="150" rx="20" fill="url(#cardGradient1)" opacity="0.9"/>
+  <text x="930" y="630" class="title" font-size="26">FIQH OF DUA</text>
+  <text x="930" y="670" class="title" font-size="26">& DHIKR</text>
+</svg>
+
+

@@ -1,0 +1,55 @@
+<svg width="800" height="500" viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="coverGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1f1f1f"/>
+      <stop offset="100%" stop-color="#3b2d2f"/>
+    </linearGradient>
+    <linearGradient id="edgeGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e9d8a6"/>
+      <stop offset="100%" stop-color="#cbb279"/>
+    </linearGradient>
+    <style>
+      .title {
+        font-family: 'Times New Roman', 'Georgia', serif;
+        fill: #ffdb70;
+        font-size: 42px;
+        letter-spacing: 2px;
+      }
+      .subtitle {
+        font-family: 'Times New Roman', 'Georgia', serif;
+        fill: #ffdb70;
+        font-size: 28px;
+        letter-spacing: 2px;
+      }
+      .spine {
+        font-family: 'Times New Roman', 'Georgia', serif;
+        fill: #1f1f1f;
+        font-size: 20px;
+        letter-spacing: 4px;
+      }
+    </style>
+  </defs>
+  <rect width="800" height="500" fill="#0e1116"/>
+  <!-- Shadow -->
+  <ellipse cx="400" cy="430" rx="280" ry="35" fill="#000" opacity="0.45"/>
+  <!-- Bottom book -->
+  <g transform="translate(100 270)">
+    <rect x="0" y="0" width="600" height="120" rx="10" fill="url(#edgeGradient)"/>
+    <rect x="0" y="-80" width="600" height="120" rx="8" fill="url(#coverGradient)"/>
+    <text x="100" y="-20" class="title">Islamic Jurisprudence</text>
+    <text x="110" y="40" class="subtitle">Revised Third Edition</text>
+    <rect x="30" y="-130" width="80" height="250" rx="8" fill="#ffdb70"/>
+    <text transform="translate(65 60) rotate(-90)" class="spine">AL JAAMI GLOBAL QURAN INSTITUTE</text>
+  </g>
+  <!-- Top book -->
+  <g transform="translate(130 160)">
+    <rect x="0" y="0" width="540" height="105" rx="10" fill="url(#edgeGradient)"/>
+    <rect x="0" y="-70" width="540" height="105" rx="8" fill="#242731"/>
+    <text x="70" y="-15" class="title" font-size="34">Islamic Jurisprudence</text>
+    <text x="80" y="35" class="subtitle" font-size="24">Advanced Legal Framework</text>
+    <rect x="25" y="-115" width="70" height="215" rx="8" fill="#ffdb70"/>
+    <text transform="translate(55 45) rotate(-90)" class="spine" font-size="16">AL JAAMI GLOBAL QURAN INSTITUTE</text>
+  </g>
+</svg>
+
+
